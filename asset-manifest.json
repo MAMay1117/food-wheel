@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/food-wheel-app/static/css/main.6dd69cdf.css",
+    "main.js": "/food-wheel-app/static/js/main.1cd5c8b9.js",
+    "static/js/453.db20c913.chunk.js": "/food-wheel-app/static/js/453.db20c913.chunk.js",
+    "index.html": "/food-wheel-app/index.html",
+    "main.6dd69cdf.css.map": "/food-wheel-app/static/css/main.6dd69cdf.css.map",
+    "main.1cd5c8b9.js.map": "/food-wheel-app/static/js/main.1cd5c8b9.js.map",
+    "453.db20c913.chunk.js.map": "/food-wheel-app/static/js/453.db20c913.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6dd69cdf.css",
+    "static/js/main.1cd5c8b9.js"
+  ]
+}
